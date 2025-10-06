@@ -14,3 +14,5 @@ model.fit(train_X, train_Y)
 prediction = model.predict(test_X)
 accuracy = accuracy_score(prediction, test_Y)
 
+output = pd.read_csv('C:\\Users\\Karol\\PycharmProjects\\Iris_classification\\dane.csv', header = 0)
+print(model.predict(output))
